@@ -21,7 +21,7 @@ https://github.com/mikeroyal/Windows-11-Guide
 ### windows image command 
 https://www.windowscentral.com/how-use-dism-command-line-utility-repair-windows-10-image
 
-###
+### switch raid to achi for partition
 https://superuser.com/questions/1280141/switch-raid-to-ahci-without-reinstalling-windows-10
 
 ### disable auto update
@@ -30,24 +30,39 @@ https://superuser.com/questions/1280141/switch-raid-to-ahci-without-reinstalling
 ### specify start layout for windows 10 pc
 ```reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer" /v SpecialRoamingOverrideAllowed /t REG_DWORD /d 1 /f```
 
+
 ### check storage health
 ```
 wmic diskdrive get status
 ```
 
+### check battery health
+```
+powercfg /batteryreport
+```
+
+
+## Compression
 ### memory compressions
 https://www.majorgeeks.com/content/page/memory_compression.html
 
-### security
-https://www.xda-developers.com/things-on-new-windows-pc-tighten-security/
+### data compression
+one can use 7z to compress files.  Tried to use Unix command line that comes with git command, but slower performance to read the file.
+7z allows one to choose the data size and the compression level.  One can also pass a list of file
 
-
+```
+7z a -tzip -mx9 yourfilefile.zip @listfile.zip
+```
+listfile.zip contains the regex of the files to compress. e.g. myfile.2022*  files ends with extension 2022
 
 ### backup windows partition as squashfs
 ```
 mount -o ro /dev/sda5 /mnt/windows
 mksquashfs /mnt/windows/ ~/windows7.backup.squashfs
 ```
+
+### security
+https://www.xda-developers.com/things-on-new-windows-pc-tighten-security/
 
 ### extend trial period for windows server
 ```
@@ -60,7 +75,7 @@ Reference: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/wi
 ### redirect time zones
 ```reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services" /v fEnableTimeZoneRedirection /t REG_DWORD /d 1 /f````
 
-### windows newsgroup achive
+### windows newsgroup archive
 * https://microsoft.public.vstudio.general.narkive.com/
 
 ### windows server core option
