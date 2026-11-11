@@ -14,7 +14,8 @@ int main(void)
 
 ```
 
-
+### ios
+* https://github.com/vsouza/awesome-ios
 
 ### Update of frameworks and comparisons.
 * https://www.hackingwithswift.com/interviews/meng-to-swiftui-vs-react-vs-flutter
@@ -33,7 +34,10 @@ int main(void)
 
 ### reading
 * https://useyourloaf.com/categories/objective-c/
+* https://github.com/frankfenghua/ios
 * https://github.com/lapcat
+* http://andrewd.ces.clemson.edu/courses/cpsc102/notes/
+* https://github.com/frankfenghua/ios
 
 ### strong, weak, assign, copy, atomic nonatomic
 * strong is default for object.
