@@ -1,3 +1,19 @@
+### compiling basic program
+```
+clang -framework Foundation -fobjc-arc objc.m -o objc
+
+
+#import <Foundation/Foundation.h>
+
+int main(void)
+{
+  NSLog(@"Hello World");
+  NSLog(2+3);
+
+}
+
+```
+
 
 
 ### Update of frameworks and comparisons.
