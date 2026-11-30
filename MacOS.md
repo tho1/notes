@@ -36,6 +36,7 @@ strings firmaware.bin
 * https://reverseengineering.stackexchange.com/questions/17262/binwalk-alternative?noredirect=1&lq=1
 
 
+
 ### menu
 defaults write com.apple.dt.Xcode ShowDVTDebugMenu -bool YES
 sudo mkdir -p /Applications/Xcode.app/Contents/Developer/AppleInternal/Library/Xcode
@@ -73,6 +74,11 @@ https://smallhacks.wordpress.com/2018/11/11/how-to-support-old-osx-version-with-
 
 ### syscall related info
 https://stackoverflow.com/questions/14370328/where-is-syscall-sw-h-in-mac-os-x
+
+### running X11 apps remotely on Mac
+Main dependency is XQuartz as render layer.
+https://www.flagsoft.com/cmswp/support/kb/running-x11-applications-on-mac-os-x/
+https://medium.com/@abaqueiro/how-to-run-local-or-remote-gui-apps-in-mac-through-ssh-in-xorg-server-0a85e4b8cabc
 
 ### M1 Mac OS X assembly sample
 https://gist.github.com/zeusdeux/bb5b5b0aac1a39d4f9cec0d4f9a44ffb
