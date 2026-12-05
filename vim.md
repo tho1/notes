@@ -5,7 +5,7 @@ http://www.skywind.me/blog/tags/vim
 
 ### vim tutorial
 https://github.com/mhinz/vim-galore 
-
+https://opensource.com/article/21/12/vanilla-vim-config
 
 ### vim plugins
 * [for sysadmin](https://www.redhat.com/sysadmin/five-vim-plugins)
